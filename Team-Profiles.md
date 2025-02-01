@@ -2,7 +2,7 @@
 **Contact Information:** <br />
 _Email_: sophiajacob@ku.edu <br />
 _Phone Number_: 913-708-5764 <br />
-_Meeting Availability_: Monday, Wednesday, Friday from 4:30pm onwards, Tuesday/Thursday from 6:30pm onwards <br />
+_Meeting Availability_: Monday, Wednesday, Friday from 4:30 PM onwards, Tuesday/Thursday from 6:30 PM onwards <br />
 
 **Expertise:** <br />
 _Tools/Technologies_: Python, C++, C, SQL, HTML <br />
@@ -19,7 +19,7 @@ _Soft Skills_: Organizational skills, Leadership, Communication, Integrity, Prob
 **Contact Information:** <br />
 _Email_: anna.lin@ku.edu <br />
 _Phone Number_: 316-250-1568 <br />
-_Meeting Availability_: Monday, Wednesday, Friday from 4:30pm onwards <br />
+_Meeting Availability_: Monday, Wednesday, Friday from 4:30 PM onwards <br />
 
 **Expertise:** <br />
 _Tools/Technologies_: Python, C++, C, HTML, Figma <br />
@@ -36,7 +36,7 @@ _Soft Skills_: Organization, Communication, Creativity <br />
 **Contact Information:** <br />
 _Email_: nimrasyed@ku.edu <br />
 _Phone Number_: 913-749-7148 <br />
-_Meeting Availability_: Monday, Wednesday, Friday from 4:30pm-6:00pm <br />
+_Meeting Availability_: Monday, Wednesday, Friday from 4:30-6:00 PM <br />
 
 **Expertise:**
 _Tools/Technologies_: Python, MySQL/MariaDB, Database DesignSoft <br />
@@ -53,7 +53,7 @@ _Skills_: Communication, Organization, Management, Creative <br />
 **Contact Information:** <br />
 _Email_: kusuma.s.murthy@ku.edu <br />
 _Phone Number_: 913-703-8378 <br />
-_Meeting Availability_: Wednesday and Friday from 4:30pm-6:00pm <br />
+_Meeting Availability_: Wednesday and Friday from 4:30-6:00 PM <br />
 
 **Expertise:** <br />
 _Tools/Technologies_: Python, C#, MySQL/MariaDB, Database Design, SQL Server Manager <br />
@@ -71,7 +71,7 @@ _Soft Skills_: Communication, Organization, Management <br />
 **Contact Information:** <br />
 _Email_: ellanguyen37@ku.edu <br />
 _Phone Number_: 913-337-1876 <br />
-_Meeting Availability_: Wednesday and Friday from 4:30pm-6:00pm <br />
+_Meeting Availability_: Wednesday and Friday from 4:30-6:00 PM <br />
 
 **Expertise:**
 _Tools/Technologies_: Python, C, C++, C#, MySQL, JavaScript <br />
@@ -88,7 +88,7 @@ _Soft Skills_: Adaptability, Teamwork, Organization, Management <br />
 **Contact Information:** <br />
 _Email_: nikkavuong@ku.edu <br />
 _Phone Number_: 785-979-0745 <br />
-_Meeting Availability_: Wednesday and Friday from 3:00pm-5:30pm <br />
+_Meeting Availability_: Wednesday and Friday from 3:00-5:30 PM <br />
 
 **Expertise:** <br />
 _Tools/Technologies_: Python, C, C++ <br />
