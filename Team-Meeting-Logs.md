@@ -1,5 +1,5 @@
 # **Team Meeting 02.01**
-_Date_: February 1, 2025 </br>
+_Date_: February 1, 2025 <\br>
 Time: 3:00pm-4:00pm
 
 Location: Discord meeting 
