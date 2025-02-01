@@ -12,7 +12,8 @@ _Tasks Allocated_:
 * Kusuma: Complete Scope Statement. 
 * Nikka: Complete Project Meeting Log. Set up Wiki page in Github Repository. 
 * Nimra: Complete Vision Statement.
-*Sophia: Complete Scope Statement. 
+* Sophia: Complete Scope Statement. 
+
 _Follow-Up Actions_: Following meeting will be on February 8, 2025, at 3:00pm to further develop our database idea. 
 
 # Team Meeting 01.22
