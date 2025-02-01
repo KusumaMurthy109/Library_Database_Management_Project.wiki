@@ -3,7 +3,6 @@
 _Email_: sophiajacob@ku.edu <br />
 _Phone Number_: 913-708-5764 <br />
 _Meeting Availability_: Monday, Wednesday, Friday from 4:30 PM onwards, Tuesday/Thursday from 6:30 PM onwards <br />
-![](https://cdn.britannica.com/36/123536-050-95CB0C6E/Variety-fruits-vegetables.jpg)
 **Expertise:** <br />
 _Tools/Technologies_: Python, C++, C, SQL, HTML <br />
 _Soft Skills_: Organizational skills, Leadership, Communication, Integrity, Problem-Solving <br />
