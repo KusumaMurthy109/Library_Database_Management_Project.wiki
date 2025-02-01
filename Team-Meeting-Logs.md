@@ -14,7 +14,7 @@ Brainstorming Session: Discussed and completed the Part 1: Project Visions/Plan 
 
 Tasks Allocated: 
 Anna: Complete GitHub Repository Management description. 
-Ella: Complete Team Organization and Profile description. 
+Ella: Complete Team Organization and Profile description./br 
 Kusuma: Complete Scope Statement. 
 Nikka: Complete Project Meeting Log. Set up Wiki page in Github Repository. 
 Nimra: Complete Vision Statement. 
