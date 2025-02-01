@@ -13,10 +13,16 @@ Follow-Up Actions: Following meeting will be on February 8, 2025, at 3:00pm to f
 # Team Meeting 01.22
 Date: January 22, 2025
 Time: 4:00pm-5:00pm
+
 Location: Discord meeting
+
 Objective: Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. 
+
 Team Members Present: Anna, Ella, Kusuma, Nikka, Nimra, Sophia 
+
 Brainstorming Session: Discussed potential database design ideas 
+
 Tasks Allocated: Each member is responsible for completing their profile and uploading their headshot.
+
 Follow-Up Actions: Scheduled the next meeting on February 1, 2025, at 3:00pm to complete Part 1: Project Visions/Plan.
 
