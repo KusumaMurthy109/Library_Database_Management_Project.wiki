@@ -14,7 +14,7 @@ _Soft Skills_: Organizational skills, Leadership, Communication, Integrity, Prob
 * Collaborate with other team members to complete project artifacts/deliverables, such as the development of the relational database and the backend code.
 * Streamline communication between the TA, Professor, and team members. Main point of contact.
 
-![](file:///Users/nikkavuong/Downloads/anna.PNG)
+
 # Anna Lin - Software Developer 
 **Contact Information:** <br />
 _Email_: anna.lin@ku.edu <br />
