@@ -59,7 +59,7 @@ _Meeting Availability_: Wednesday and Friday from 4:30-6:00 PM <br />
 _Tools/Technologies_: Python, C#, MySQL/MariaDB, Database Design, SQL Server Manager <br />
 _Soft Skills_: Communication, Organization, Management <br />
 
-**Responsible For: ** <br />
+**Responsible For:** <br />
 * Design systems to address the business needs. 
 * Establish the project features and attributes.
 * Communicate with team members and stakeholders to determine the needs and deliverables of the system.
@@ -77,7 +77,7 @@ _Meeting Availability_: Wednesday and Friday from 4:30-6:00 PM <br />
 _Tools/Technologies_: Python, C, C++, C#, MySQL, JavaScript <br />
 _Soft Skills_: Adaptability, Teamwork, Organization, Management <br />
 
-**Responsible For: ** <br />
+**Responsible For:** <br />
 * Identifying and setting requirements according to the requirements document. 
 * Establishing project features and attributes. Making sure system requirements are met. 
 * Work with the Scrum Master to ensure that the team is within the scope of the requirements established. 
