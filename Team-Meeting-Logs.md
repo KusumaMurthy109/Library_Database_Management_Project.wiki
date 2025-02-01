@@ -4,10 +4,8 @@
 **_Location_:** Discord meeting <br />
 **_Objective_:** Discuss and define the project vision and scope. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
-**_Task Completion Confirmation_:** <br />
-* All members completed their profiles and upload their headshot. <br />
-**_Brainstorming Session_:** <br />
-* Discussed and completed the Part 1: Project Visions/Plan and brainstormed potential queries and reports users may be interested in (used the project description as a guide) <br />
+**_Task Completion Confirmation_:** All members completed their profiles and upload their headshot. <br />
+**_Brainstorming Session_:** Discussed and completed the Part 1: Project Visions/Plan and brainstormed potential queries and reports users may be interested in (used the project description as a guide) <br />
 **_Tasks Allocated_:** <br />
 * Anna: Complete GitHub Repository Management description. 
 * Ella: Complete Team Organization and Profile description. 
@@ -15,12 +13,13 @@
 * Nikka: Complete Project Meeting Log. Set up Wiki page in Github Repository. 
 * Nimra: Complete Vision Statement.
 * Sophia: Complete Scope Statement. <br />
+
 **_Follow-Up Actions_:** Following meeting will be on February 8, 2025, at 3:00pm to further develop our database idea. <br />
 
 # Team Meeting 01.22
-**_Date_:**January 22, 2025 <br />
+**_Date_:** January 22, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:**Discord meeting <br />
+**_Location_:** Discord meeting <br />
 **_Objective_:** Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br /> <br />
 **_Brainstorming Session_:** <br />
