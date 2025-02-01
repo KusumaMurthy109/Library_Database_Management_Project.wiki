@@ -1,4 +1,3 @@
-![](https://drive.google.com/drive/folders/1RHWW5sX_LR49eC6DobKjx6BdQ6Ah7o-f)
 # Sophia Jacob - Project Manager 
 _Contact Information_: <br />
 _Email_: sophiajacob@ku.edu <br />
@@ -16,8 +15,23 @@ _Responsible For_: <br />
 * Collaborate with other team members to complete project artifacts/deliverables, such as the development of the relational database and the backend code.
 * Streamline communication between the TA, Professor, and team members. Main point of contact.
 
-
 # Anna Lin - Software Developer 
+_Contact Information_:
+_Email_: [anna.lin@ku.edu](mailto:anna.lin@ku.edu)
+_Phone Number_: 316-250-1568
+_Meeting Availability_: Monday, Wednesday, Friday’s 4:30pm onwards
+
+_Expertise_: 
+_Tools/Technologies_: Python, C++, C, HTML, Figma
+_Soft Skills_: Organization, Communication, Creativity
+
+_Responsible For_:
+* Responsible for developing the overarching logic for managing the data in the database with the Database Designer.
+* Communicate with the team to produce clean and effective code.
+* Ensure that the solution meets the needs given by the solution architect.
+* Collaborates with QA Engineer to ensure the database's quality and usability.
+
+
 # Nimra Syed - Database Designer 
 # Kusuma Murthy - Solution Architect
 # Ella Nguyen - Quality Assurance Engineer 
