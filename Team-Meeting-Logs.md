@@ -6,7 +6,6 @@ _Objective_: Discuss and define the project vision and scope. <br />
 _Team Members Present_: Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 _Task Completion Confirmation_: All members completed their profiles and upload their headshot. <br />
 _Brainstorming Session_: Discussed and completed the Part 1: Project Visions/Plan and brainstormed potential queries and reports users may be interested in (used the project description as a guide) <br />
-
 _Tasks Allocated_: 
 * Anna: Complete GitHub Repository Management description. 
 * Ella: Complete Team Organization and Profile description. 
