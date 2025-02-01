@@ -16,16 +16,16 @@ _Responsible For_: <br />
 * Streamline communication between the TA, Professor, and team members. Main point of contact.
 
 # Anna Lin - Software Developer 
-_Contact Information_:
-_Email_: [anna.lin@ku.edu](mailto:anna.lin@ku.edu)
-_Phone Number_: 316-250-1568
-_Meeting Availability_: Monday, Wednesday, Friday’s 4:30pm onwards
+_Contact Information_: <br />
+_Email_: anna.lin@ku.edu <br />
+_Phone Number_: 316-250-1568 <br />
+_Meeting Availability_: Monday, Wednesday, Friday’s 4:30pm onwards <br />
 
-_Expertise_: 
-_Tools/Technologies_: Python, C++, C, HTML, Figma
-_Soft Skills_: Organization, Communication, Creativity
+_Expertise_: <br />
+_Tools/Technologies_: Python, C++, C, HTML, Figma <br />
+_Soft Skills_: Organization, Communication, Creativity <br />
 
-_Responsible For_:
+_Responsible For_: <br />
 * Responsible for developing the overarching logic for managing the data in the database with the Database Designer.
 * Communicate with the team to produce clean and effective code.
 * Ensure that the solution meets the needs given by the solution architect.
