@@ -1,5 +1,5 @@
 # Team Meeting 02.01
-Date: February 1, 2025
+Date: February 1, 2025 \n
 Time: 3:00pm-4:00pm
 Location: Discord meeting 
 Objective: Discuss and define the project vision and scope. 
