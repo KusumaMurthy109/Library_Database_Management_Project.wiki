@@ -1,4 +1,4 @@
-#Team Meeting 02.01
+# Team Meeting 02.01
 **_Date_:** February 1, 2025 <br />
 **_Time_:** 3:00-4:00 PM <br />
 **_Location_:** Discord meeting <br />
@@ -17,7 +17,7 @@
 * Sophia: Complete Scope Statement. 
 **_Follow-Up Actions_:** Following meeting will be on February 8, 2025, at 3:00pm to further develop our database idea. 
 
-#Team Meeting 01.22
+# Team Meeting 01.22
 _Date_: January 22, 2025 <br />
 _Time_: 4:00-5:00 PM <br />
 _Location_: Discord meeting <br />
