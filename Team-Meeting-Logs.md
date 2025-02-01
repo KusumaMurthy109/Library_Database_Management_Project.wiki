@@ -23,7 +23,7 @@
 **_Time_:** 4:00-5:00 PM <br />
 **_Location_:** Discord meeting <br />
 **_Objective_:** Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. <br />
-**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br /> <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br /> 
 **_Brainstorming Session_:** <br />
 * Discussed potential database design ideas <br />
 
