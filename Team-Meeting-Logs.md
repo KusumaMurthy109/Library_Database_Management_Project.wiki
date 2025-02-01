@@ -17,12 +17,12 @@ _Tasks Allocated_:
 _Follow-Up Actions_: Following meeting will be on February 8, 2025, at 3:00pm to further develop our database idea. 
 
 # Team Meeting 01.22
-Date: January 22, 2025
-Time: 4:00pm-5:00pm
-Location: Discord meeting
-Objective: Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. 
-Team Members Present: Anna, Ella, Kusuma, Nikka, Nimra, Sophia 
-Brainstorming Session: Discussed potential database design ideas 
-Tasks Allocated: Each member is responsible for completing their profile and uploading their headshot.
-Follow-Up Actions: Scheduled the next meeting on February 1, 2025, at 3:00pm to complete Part 1: Project Visions/Plan.
+_Date_: January 22, 2025 <br />
+_Time_: 4:00pm-5:00pm <br />
+_Location_: Discord meeting <br />
+_Objective_: Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. <br />
+_Team Members Present_: Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+_Brainstorming Session_: Discussed potential database design ideas <br />
+_Tasks Allocated_: Each member is responsible for completing their profile and uploading their headshot. <br />
+_Follow-Up Actions_: Scheduled the next meeting on February 1, 2025, at 3:00pm to complete Part 1: Project Visions/Plan. <br />
 
