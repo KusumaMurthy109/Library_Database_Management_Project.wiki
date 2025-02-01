@@ -27,8 +27,10 @@ _Location_: Discord meeting <br />
 _Objective_: Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. <br />
 _Team Members Present_: Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 _Brainstorming Session_:
-* Discussed potential database design ideas <br />
+* Discussed potential database design ideas
+
 _Tasks Allocated_: 
-* Each member is responsible for completing their profile and uploading their headshot. <br />
+* Each member is responsible for completing their profile and uploading their headshot.
+
 _Follow-Up Actions_: Scheduled the next meeting on February 1, 2025, at 3:00pm to complete Part 1: Project Visions/Plan. <br />
 
