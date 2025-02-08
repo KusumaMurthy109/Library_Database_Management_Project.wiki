@@ -1,6 +1,6 @@
 # Team Meeting 02.08
 **_Date_:** February 8, 2025 <br />
-**_Time_:** 3:00-4:00 PM <br />
+**_Time_:** 3:00-5:00 PM <br />
 **_Location_:** Discord meeting <br />
 **_Objective_:** Discuss and define the database requirements. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
