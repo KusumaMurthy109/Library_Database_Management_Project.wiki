@@ -1,3 +1,23 @@
+# Team Meeting 02.08
+**_Date_:** February 8, 2025 <br />
+**_Time_:** 3:00-4:00 PM <br />
+**_Location_:** Discord meeting <br />
+**_Objective_:** Discuss and define the database requirements. <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members completed their section in Part 1. <br />
+**_Brainstorming Session_:** 
+* Discussed and completed the Part 2: Database Requirements. This includes stakeholders, requirements, hardware and software requirements. <br />
+
+**_Tasks Allocated_:** <br />
+* Anna: Complete Stakeholders description. 
+* Ella: Complete Hardware and Software Requirements description. 
+* Kusuma: Complete Requirements description. 
+* Nikka: Complete Requirements description. 
+* Nimra: Complete Requirements description.
+* Sophia: Complete Requirements description. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on February 15, 2025, at 3:00pm to develop our conceptual modeling of the database system. <br />
+
 # Team Meeting 02.01
 **_Date_:** February 1, 2025 <br />
 **_Time_:** 3:00-4:00 PM <br />
