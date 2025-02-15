@@ -1,3 +1,23 @@
+# Team Meeting 02.15
+**_Date_:** February 14, 2025 <br />
+**_Time_:** 4:00-5:00 PM <br />
+**_Location_:** Discord meeting <br />
+**_Objective_:** Create our ER diagram. <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members completed their section in Part 2. <br />
+**_Brainstorming Session_:** 
+* Discussed and completed the Part 3: Conceptual Modeling. This includes identifying components and creating our ER diagram. <br />
+
+**_Tasks Allocated_:** <br />
+* Anna: Complete Introduction. 
+* Ella: Complete ER components. 
+* Kusuma: Complete ER components. 
+* Nikka: Complete ER diagram. 
+* Nimra: Complete ER diagram.
+* Sophia: Complete ER diagram. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on February 22, 2025, at 3:00pm to develop our logical relational model of the database system. <br />
+
 # Team Meeting 02.08
 **_Date_:** February 8, 2025 <br />
 **_Time_:** 3:00-5:00 PM <br />
