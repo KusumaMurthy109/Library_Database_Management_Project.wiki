@@ -6,7 +6,7 @@
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their section in Part 3. <br />
 **_Brainstorming Session_:** 
-* Started looking at Part 4 requirements. <br />
+* Start on Part 4 requirements. <br />
 
 **_Follow-Up Actions_:** Following meeting will be on March 1, 2025, at 3:00pm to develop our logical relational model of the database system. <br />
 
@@ -28,7 +28,7 @@
 * Nimra: Complete ER diagram.
 * Sophia: Complete ER diagram. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on February 22, 2025, at 4:30pm to develop our logical relational model of the database system. <br />
+**_Follow-Up Actions_:** Following meeting will be on February 22, 2025, at 4:30pm to review Part 2 and Part 3. <br />
 
 # Team Meeting 02.08
 **_Date_:** February 8, 2025 <br />
