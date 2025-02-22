@@ -1,5 +1,17 @@
+# Team Meeting 02.22
+**_Date_:** February 22, 2025 <br />
+**_Time_:** 4:30-5:00 PM <br />
+**_Location_:** Discord meeting <br />
+**_Objective_:** Review Part 2 and Part 3 for submission. <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members completed their section in Part 3. <br />
+**_Brainstorming Session_:** 
+* Started looking at Part 4 requirements. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on March 1, 2025, at 3:00pm to develop our logical relational model of the database system. <br />
+
 # Team Meeting 02.15
-**_Date_:** February 14, 2025 <br />
+**_Date_:** February 15, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
 **_Location_:** Discord meeting <br />
 **_Objective_:** Create our ER diagram. <br />
@@ -16,7 +28,7 @@
 * Nimra: Complete ER diagram.
 * Sophia: Complete ER diagram. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on February 22, 2025, at 3:00pm to develop our logical relational model of the database system. <br />
+**_Follow-Up Actions_:** Following meeting will be on February 22, 2025, at 4:30pm to develop our logical relational model of the database system. <br />
 
 # Team Meeting 02.08
 **_Date_:** February 8, 2025 <br />
@@ -36,7 +48,7 @@
 * Nimra: Complete Requirements description.
 * Sophia: Complete Requirements description. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on February 15, 2025, at 3:00pm to develop our conceptual modeling of the database system. <br />
+**_Follow-Up Actions_:** Following meeting will be on February 15, 2025, at 4:00pm to develop our conceptual modeling of the database system. <br />
 
 # Team Meeting 02.01
 **_Date_:** February 1, 2025 <br />
