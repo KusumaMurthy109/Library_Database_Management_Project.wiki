@@ -8,7 +8,7 @@
 **_Brainstorming Session_:** 
 * Make final edits to Part 3. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on March 8, 2025, at 3:00pm to develop our logical relational model of the database system. <br />
+**_Follow-Up Actions_:** Following meeting will be on March 15, 2025, at 3:00pm to develop our logical relational model of the database system. <br />
 
 # Team Meeting 03.01
 **_Date_:** March 1, 2025 <br />
