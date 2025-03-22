@@ -6,14 +6,14 @@
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their assigned work for Part 4. <br />
 **_Brainstorming Session_:** 
-* Work on completing Part 4. <br />
+* Continue working on Part 4. <br />
 
 **_Tasks Allocated_:** <br />
 * Anna: Define attributes and domains.
 * Ella: Establish functional dependencies. 
 * Kusuma: Complete Introduction.  
 * Nikka: Determine primary keys. 
-* Nimra: Identify Relations. 
+* Nimra: Identify relations. 
 * Sophia: Establish foreign keys.<br />
 
 **_Follow-Up Actions_:** Following meeting will be on March 29, 2025, at 4:00pm to finish the logical relational model of the database system. <br />
