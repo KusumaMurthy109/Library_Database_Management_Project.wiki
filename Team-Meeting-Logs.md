@@ -8,6 +8,14 @@
 **_Brainstorming Session_:** 
 * Work on completing Part 4. <br />
 
+**_Tasks Allocated_:** <br />
+* Anna: Define attributes and domains.
+* Ella: Establish functional dependencies. 
+* Kusuma: Complete Introduction.  
+* Nikka: Determine primary keys. 
+* Nimra: Identify Relations. 
+* Sophia: Establish foreign keys.<br />
+
 **_Follow-Up Actions_:** Following meeting will be on March 29, 2025, at 4:00pm to finish the logical relational model of the database system. <br />
 
 # Team Meeting 03.08
