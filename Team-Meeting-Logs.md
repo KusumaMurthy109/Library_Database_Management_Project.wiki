@@ -18,7 +18,7 @@
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their assigned work for Part 4. <br />
 **_Brainstorming Session_:** 
-* Continue working on Part 4. <br />
+* Start working on Part 4: The Logical Relational Model. <br />
 
 **_Tasks Allocated_:** <br />
 * Anna: Define attributes and domains.
