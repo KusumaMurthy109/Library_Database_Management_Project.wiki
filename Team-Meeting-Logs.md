@@ -1,3 +1,15 @@
+# Team Meeting 03.26
+**_Date_:** March 26, 2025 <br />
+**_Time_:** 6:30-7:30 PM <br />
+**_Location_:** Discord meeting <br />
+**_Objective_:** Continue working on Part 4 for submission.  <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members worked on Section 1, 2.1, 2.2, 2.3. <br />
+**_Brainstorming Session_:** 
+* Continue Part 4: The Logical Relational Model. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on March 29, 2025, at 4:00pm to finish the logical relational model of the database system before the deadline. <br />
+
 # Team Meeting 03.22
 **_Date_:** March 22, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
