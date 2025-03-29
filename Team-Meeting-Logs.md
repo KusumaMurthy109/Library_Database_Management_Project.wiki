@@ -2,7 +2,7 @@
 **_Date_:** March 28, 2025 <br />
 **_Time_:** 7:00-8:00 PM <br />
 **_Location_:** Discord meeting <br />
-**_Objective_:** Made changes to Part 4 due to some issues noted by Professor and TA.  <br />
+**_Objective_:** Impromptu meeting to make changes to Part 4 due to some issues noted by Professor and TA.  <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members worked on finishing Part 4. <br />
 **_Brainstorming Session_:** 
