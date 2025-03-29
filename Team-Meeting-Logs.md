@@ -6,7 +6,7 @@
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members worked on finishing Part 4. <br />
 **_Brainstorming Session_:** 
-* Continue Part 4: The Logical Relational Model. <br />
+* Finish Part 4: The Logical Relational Model. <br />
 
 **_Follow-Up Actions_:** Following meeting will be on March 29, 2025, at 4:00pm to start on Part 5. <br />
 
