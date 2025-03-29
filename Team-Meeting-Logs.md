@@ -1,12 +1,24 @@
+# Team Meeting 03.29
+**_Date_:** March 29, 2025 <br />
+**_Time_:** 4:00-5:00 PM <br />
+**_Location_:** Discord meeting <br />
+**_Objective_:** Set up for Part 5: Physical Database Design <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members are login to their MariaDB. <br />
+**_Brainstorming Session_:** 
+* Team plans to implement database using platform MariaDB. Tried to push to Github. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on April 9th, 2025, at 3:00pm to start the implementation of Part 5. <br />
+
 # Team Meeting 03.28
 **_Date_:** March 28, 2025 <br />
 **_Time_:** 7:00-8:00 PM <br />
 **_Location_:** Discord meeting <br />
-**_Objective_:** Impromptu meeting to make changes to Part 4 due to some issues noted by Professor and TA.  <br />
+**_Objective_:** Impromptu meeting to refine most of the sections due to normalization considerations.  <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members worked on finishing Part 4. <br />
 **_Brainstorming Session_:** 
-* Finish Part 4: The Logical Relational Model. <br />
+* Refined the ER Diagram of Part 3 which is reflected in the changes made in Part 4. <br />
 
 **_Follow-Up Actions_:** Following meeting will be on March 29, 2025, at 4:00pm to start on Part 5. <br />
 
