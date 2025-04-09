@@ -1,3 +1,15 @@
+# Team Meeting 04.09
+**_Date_:** April 09, 2025 <br />
+**_Time_:** 3:00-5:00 PM <br />
+**_Location_:** In-person meeting <br />
+**_Objective_:** Continue working on Part 5: Physical Database Design <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members started working on scripts. <br />
+**_Brainstorming Session_:** 
+* Team plans to implement database using platform MariaDB. Started setting up scripts. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on April 12th, 2025, at 3:00pm to continue the implementation of Part 5. <br />
+
 # Team Meeting 03.29
 **_Date_:** March 29, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
