@@ -1,7 +1,7 @@
 # Team Meeting 04.12
 **_Date_:** April 12, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:** In-person meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members started working on data population. <br />
