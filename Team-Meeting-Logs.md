@@ -1,3 +1,15 @@
+# Team Meeting 04.19
+**_Date_:** April 19, 2025 <br />
+**_Time_:** 3:00-5:00 PM <br />
+**_Location_:** Discord Meeting  <br />
+**_Objective_:** Continue working on Part 5: Physical Database Design <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
+**_Task Completion Confirmation_:** All members work on finishing the creating the queries. <br />
+**_Brainstorming Session_:** 
+* Team worked on creating all the queries for the database. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on April 22th, 2025, at 11:00pm to continue the implementation of Part 5. <br />
+
 # Team Meeting 04.15
 **_Date_:** April 15, 2025 <br />
 **_Time_:** 11:00-1:00 PM <br />
