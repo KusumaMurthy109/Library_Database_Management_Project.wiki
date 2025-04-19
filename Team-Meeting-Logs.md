@@ -4,7 +4,7 @@
 **_Location_:** Discord Meeting  <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
-**_Task Completion Confirmation_:** All members work on finishing the creating the queries. <br />
+**_Task Completion Confirmation_:** All members work on finishing the queries. <br />
 **_Brainstorming Session_:** 
 * Team worked on creating all the queries for the database. <br />
 
