@@ -1,3 +1,16 @@
+# Team Meeting 04.22
+**_Date_:** April 21, 2025 <br />
+**_Time_:** 11:00-1:00 PM <br />
+**_Location_:** In-person Meeting  <br />
+**_Objective_:** Continue working on preparing out database for testing and running operations <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Sophia <br />
+**_Task Completion Confirmation_:** All members continue checking query output <br />
+**_Brainstorming Session_:** 
+* Team started working on generating reports. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on April 22th, 2025, at 11:00am to continue the implementation of Part 5. <br />
+
+
 # Team Meeting 04.21
 **_Date_:** April 21, 2025 <br />
 **_Time_:** 3:30-5:00 PM <br />
@@ -25,7 +38,7 @@
 # Team Meeting 04.15
 **_Date_:** April 15, 2025 <br />
 **_Time_:** 11:00-1:00 PM <br />
-**_Location_:** In-person meeting  <br />
+**_Location_:** In-person Meeting  <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members started creating queries. <br />
@@ -49,7 +62,7 @@
 # Team Meeting 04.09
 **_Date_:** April 09, 2025 <br />
 **_Time_:** 3:00-5:00 PM <br />
-**_Location_:** In-person meeting <br />
+**_Location_:** In-person Meeting <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members started working on scripts. <br />
@@ -61,7 +74,7 @@
 # Team Meeting 03.29
 **_Date_:** March 29, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Set up for Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members are login to their MariaDB. <br />
@@ -73,7 +86,7 @@
 # Team Meeting 03.28
 **_Date_:** March 28, 2025 <br />
 **_Time_:** 7:00-8:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Impromptu meeting to refine most of the sections due to normalization considerations.  <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members worked on finishing Part 4. <br />
@@ -85,7 +98,7 @@
 # Team Meeting 03.26
 **_Date_:** March 26, 2025 <br />
 **_Time_:** 6:30-7:30 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Continue working on Part 4 for submission.  <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members worked on Section 1, 2.1, 2.2, 2.3. <br />
@@ -97,7 +110,7 @@
 # Team Meeting 03.22
 **_Date_:** March 22, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Complete Part 4: The Logical Relational Model <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their assigned work for Part 4. <br />
@@ -117,7 +130,7 @@
 # Team Meeting 03.08
 **_Date_:** March 8, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Review Part 3 for submission.  <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members reviewed Part 3 for submission. <br />
@@ -129,7 +142,7 @@
 # Team Meeting 03.01
 **_Date_:** March 1, 2025 <br />
 **_Time_:** 6:00-7:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Review Part 3 for submission.  <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members reviewed Part 2 for submission. <br />
@@ -141,7 +154,7 @@
 # Team Meeting 02.22
 **_Date_:** February 22, 2025 <br />
 **_Time_:** 4:30-5:30 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Review Part 2 for submission. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their section in Part 3. <br />
@@ -153,7 +166,7 @@
 # Team Meeting 02.15
 **_Date_:** February 15, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Create our ER diagram. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their section in Part 2. <br />
@@ -173,7 +186,7 @@
 # Team Meeting 02.08
 **_Date_:** February 8, 2025 <br />
 **_Time_:** 3:00-5:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Discuss and define the database requirements. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their section in Part 1. <br />
@@ -193,7 +206,7 @@
 # Team Meeting 02.01
 **_Date_:** February 1, 2025 <br />
 **_Time_:** 3:00-4:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Discuss and define the project vision and scope. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
 **_Task Completion Confirmation_:** All members completed their profiles and upload their headshot. <br />
@@ -213,7 +226,7 @@
 # Team Meeting 01.22
 **_Date_:** January 22, 2025 <br />
 **_Time_:** 4:00-5:00 PM <br />
-**_Location_:** Discord meeting <br />
+**_Location_:** Discord Meeting <br />
 **_Objective_:** Assign team roles, set future meeting dates, set start time and deadlines, create role descriptions. <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br /> 
 **_Brainstorming Session_:** <br />
