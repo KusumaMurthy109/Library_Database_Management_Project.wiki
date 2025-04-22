@@ -8,7 +8,7 @@
 **_Brainstorming Session_:** 
 * Team started working on generating reports. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on April 22th, 2025, at 11:00am to continue the implementation of Part 5. <br />
+**_Follow-Up Actions_:** Following meeting will be on April 22th, 2025, at 7:30pm to continue the implementation of Part 5. <br />
 
 
 # Team Meeting 04.21
