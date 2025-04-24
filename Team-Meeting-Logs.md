@@ -1,5 +1,17 @@
+# Team Meeting 04.23
+**_Date_:** April 23, 2025 <br />
+**_Time_:** 7:30-9:00 PM <br />
+**_Location_:** Discord Meeting  <br />
+**_Objective_:** Continue working on preparing out database for testing and running operations <br />
+**_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra Sophia <br />
+**_Task Completion Confirmation_:** All members continue working on modifying queries for correct output <br />
+**_Brainstorming Session_:** 
+* Team started working on generating reports. <br />
+
+**_Follow-Up Actions_:** Following meeting will be on April 25th, 2025, at 4:30pm to continue the implementation of Part 5. <br />
+
 # Team Meeting 04.22
-**_Date_:** April 21, 2025 <br />
+**_Date_:** April 22, 2025 <br />
 **_Time_:** 11:00-1:00 PM <br />
 **_Location_:** In-person Meeting  <br />
 **_Objective_:** Continue working on preparing out database for testing and running operations <br />
@@ -8,7 +20,7 @@
 **_Brainstorming Session_:** 
 * Team started working on generating reports. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on April 22th, 2025, at 7:30pm to continue the implementation of Part 5. <br />
+**_Follow-Up Actions_:** Following meeting will be on April 23th, 2025, at 7:30pm to continue the implementation of Part 5. <br />
 
 
 # Team Meeting 04.21
