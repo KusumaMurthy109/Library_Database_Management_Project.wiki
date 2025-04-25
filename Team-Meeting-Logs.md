@@ -1,3 +1,15 @@
+# Team Meeting 04.25
+**_Date_:** April 25, 2025 <br />
+**_Time_:** 5:00-6:00 PM <br />
+**_Location_:** Discord Meeting  <br />
+**_Objective_:** Finalize Part 5 for submission <br />
+**_Team Members Present_:** Anna, Kusuma, Nikka, Nimra Sophia <br />
+**_Task Completion Confirmation_:** All members finished generating reports <br />
+**_Brainstorming Session_:** 
+* Team went through Part 5 requirements for submission. <br />
+
+**_Follow-Up Actions_:** Project demonstration will be on Tuesday, May 29th at  2:30pm. <br />
+
 # Team Meeting 04.23
 **_Date_:** April 23, 2025 <br />
 **_Time_:** 7:30-9:00 PM <br />
@@ -8,7 +20,7 @@
 **_Brainstorming Session_:** 
 * Team started working on generating reports. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on April 25th, 2025, at 4:30pm to continue the implementation of Part 5. <br />
+**_Follow-Up Actions_:** Following meeting will be on April 25th, 2025, at 5:00pm to wrap up Part 5. <br />
 
 # Team Meeting 04.22
 **_Date_:** April 22, 2025 <br />
