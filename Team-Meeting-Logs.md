@@ -4,11 +4,11 @@
 **_Location_:** Discord Meeting  <br />
 **_Objective_:** Finalize Part 5 for submission <br />
 **_Team Members Present_:** Anna, Kusuma, Nikka, Nimra Sophia <br />
-**_Task Completion Confirmation_:** All members finished generating reports <br />
+**_Task Completion Confirmation_:** All members tested the database for accuracy. <br />
 **_Brainstorming Session_:** 
 * Team went through Part 5 requirements for submission. <br />
 
-**_Follow-Up Actions_:** Project demonstration will be on Tuesday, May 29th at  2:30pm. <br />
+**_Follow-Up Actions_:** Project demonstration will be on Tuesday, May 29th at 2:30pm. <br />
 
 # Team Meeting 04.23
 **_Date_:** April 23, 2025 <br />
@@ -16,11 +16,11 @@
 **_Location_:** Discord Meeting  <br />
 **_Objective_:** Continue working on preparing out database for testing and running operations <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra Sophia <br />
-**_Task Completion Confirmation_:** All members continue working on modifying queries for correct output <br />
+**_Task Completion Confirmation_:** All members worked on generating reports. <br />
 **_Brainstorming Session_:** 
-* Team started working on generating reports. <br />
+* Team went through the database to ensure correct output from queries and reports. Modifying data population when needed. <br />
 
-**_Follow-Up Actions_:** Following meeting will be on April 25th, 2025, at 5:00pm to wrap up Part 5. <br />
+**_Follow-Up Actions_:** Following meeting will be on April 25th, 2025, at 5:00pm to finalize Part 5 submission. <br />
 
 # Team Meeting 04.22
 **_Date_:** April 22, 2025 <br />
@@ -28,7 +28,7 @@
 **_Location_:** In-person Meeting  <br />
 **_Objective_:** Continue working on preparing out database for testing and running operations <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Sophia <br />
-**_Task Completion Confirmation_:** All members continue checking query output <br />
+**_Task Completion Confirmation_:** All members worked on checking query output. <br />
 **_Brainstorming Session_:** 
 * Team started working on generating reports. <br />
 
@@ -41,7 +41,7 @@
 **_Location_:** Discord Meeting  <br />
 **_Objective_:** Continue working on preparing out database for testing and running operations <br />
 **_Team Members Present_:** Anna, Ella, Nikka, Sophia <br />
-**_Task Completion Confirmation_:** All members work on finishing the queries. <br />
+**_Task Completion Confirmation_:** All members finished queries creation. <br />
 **_Brainstorming Session_:** 
 * Team worked on ensuring all query outputs are accurate to the data. <br />
 
@@ -53,9 +53,9 @@
 **_Location_:** Discord Meeting  <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
-**_Task Completion Confirmation_:** All members work on finishing the queries. <br />
+**_Task Completion Confirmation_:** All members started working on queries required. <br />
 **_Brainstorming Session_:** 
-* Team worked on creating all the queries for the database. <br />
+* Team continued creating all the queries for the database. <br />
 
 **_Follow-Up Actions_:** Following meeting will be on April 22th, 2025, at 11:00am to continue the implementation of Part 5. <br />
 
@@ -65,9 +65,9 @@
 **_Location_:** In-person Meeting  <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
-**_Task Completion Confirmation_:** All members started creating queries. <br />
+**_Task Completion Confirmation_:** All members populated the database with data. <br />
 **_Brainstorming Session_:** 
-* Team worked on creating all the queries for the database. <br />
+* Team worked on creating the required queries for the database. <br />
 
 **_Follow-Up Actions_:** Following meeting will be on April 19th, 2025, at 3:00pm to continue the implementation of Part 5. <br />
 
@@ -77,7 +77,7 @@
 **_Location_:** Discord Meeting <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
-**_Task Completion Confirmation_:** All members started working on data population. <br />
+**_Task Completion Confirmation_:** All members finished creating the tables. <br />
 **_Brainstorming Session_:** 
 * Team worked on populating the tables with data. <br />
 
@@ -89,7 +89,7 @@
 **_Location_:** In-person Meeting <br />
 **_Objective_:** Continue working on Part 5: Physical Database Design <br />
 **_Team Members Present_:** Anna, Ella, Kusuma, Nikka, Nimra, Sophia <br />
-**_Task Completion Confirmation_:** All members started working on scripts. <br />
+**_Task Completion Confirmation_:** No tasked assigned. <br />
 **_Brainstorming Session_:** 
 * Team created all the tables using DDL scripts. <br />
 
